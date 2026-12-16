@@ -1,8 +1,8 @@
 {
-  "name": "hw-35-react",
+  "name": "hw-36-react",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://breoner.github.io/HW-35-react",
+  "homepage": "https://breoner.github.io/HW-36-react",
   "dependencies": {
     "@reduxjs/toolkit": "^1.9.7",
     "@testing-library/jest-dom": "^5.16.3",
